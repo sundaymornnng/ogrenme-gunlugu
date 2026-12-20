@@ -11,3 +11,5 @@ Dilimleme ifadesinin başlangıç ve bitiş indeksleriyle orijinal listeyi bozma
 notlar = [50, 65, 80, 90, 100]
 ilk_uc = notlar[:3]
 print(ilk_uc)  # [50, 65, 80]
+Kaynak
+Python Resmi Dokümantasyonu - Lists
